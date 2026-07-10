@@ -1,0 +1,17 @@
+# Core LangChain pieces actually imported by the scripts
+langchain-ollama>=0.2.0
+langchain-chroma>=0.1.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# PDF loader backend (used by PyPDFLoader)
+pypdf>=4.0.0
+
+# Config / utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+tenacity>=8.0.0
+tqdm>=4.66.0
+
+# Gradio UI
+gradio>=6.0.0

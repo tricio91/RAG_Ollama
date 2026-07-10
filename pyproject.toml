@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag_ollama"
+version = "0.1.0"
+description = "Local RAG over PDFs with Ollama, Chroma and Gradio"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "tricio91" }]
+dependencies = [
+    "langchain-ollama>=0.2.0",
+    "langchain-chroma>=0.1.0",
+    "langchain-community>=0.3.0",
+    "langchain-text-splitters>=0.3.0",
+    "pypdf>=4.0.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+    "tenacity>=8.0.0",
+    "tqdm>=4.66.0",
+    "gradio>=6.0.0",
+]
+
+[project.scripts]
+rag-ingest = "rag_ollama.ingest:main"
+rag-app = "rag_ollama.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
